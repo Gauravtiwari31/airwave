@@ -15,6 +15,7 @@ id = "61bf039dd1774aa5b45ebbda283d14a6"
 AI_ENABLED = "true"
 GEMINI_MODEL = "gemini-flash-latest"
 MAX_POSTS_PER_RUN = "5"
+REPO_URL = "https://github.com/Gauravtiwari31/airwave"
 # Which YouTube channels to watch and where each one posts. Channel can be an @handle or a UC… id.
 ROUTES = '''
 [
