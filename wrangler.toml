@@ -1,0 +1,28 @@
+name = "airwave"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Create with: npx wrangler kv namespace create AIRWAVE   (then paste the id here)
+[[kv_namespaces]]
+binding = "AIRWAVE"
+id = "61bf039dd1774aa5b45ebbda283d14a6"
+
+[vars]
+AI_ENABLED = "true"
+GEMINI_MODEL = "gemini-flash-latest"
+MAX_POSTS_PER_RUN = "5"
+# Which YouTube channels to watch and where each one posts. Channel can be an @handle or a UC… id.
+ROUTES = '''
+[
+  { "name": "ghanimation", "channel": "UC3bB9vtkGSghYq0Vu-9GPew", "destinations": ["discord_main", "telegram_main"], "template": "default" }
+]
+'''
+# Optional. Leave unset to use discord_main (DISCORD_WEBHOOK_MAIN) and telegram_main (TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_MAIN).
+# DESTINATIONS = '[{"id":"discord_trailers","type":"discord","webhookSecret":"DISCORD_WEBHOOK_TRAILERS"}]'
+
+[observability]
+enabled = true

@@ -1,0 +1,23 @@
+{
+  "name": "airwave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YouTube release bot: posts new uploads to Discord and Telegram. Runs on Cloudflare Workers.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.170.0"
+  }
+}

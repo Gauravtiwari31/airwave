@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local dev. In production set each with: npx wrangler secret put NAME
+DISCORD_WEBHOOK_MAIN=
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_MAIN=
+GEMINI_API_KEY=
+ADMIN_TOKEN=
