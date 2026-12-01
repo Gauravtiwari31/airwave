@@ -4,7 +4,7 @@ A YouTube release bot. When a channel uploads, Airwave posts it to Discord and T
 
 - **Live status page:** https://airwave.gauravt9431.workers.dev
 - **Announcements land in:** Telegram [@ghanimation31](https://t.me/ghanimation31) and a Discord channel
-- **Demo video:** <!-- add the unlisted YouTube / Loom link -->
+- **Demo video (1 min):** https://youtu.be/C0-zZcn7kzM — a real Short uploaded at 17:11 UTC is posted to Discord and Telegram by the 17:15 scheduled check, then a rerun posts nothing.
 
 <!-- Screenshot of the Discord embed and Telegram post goes here -->
 
